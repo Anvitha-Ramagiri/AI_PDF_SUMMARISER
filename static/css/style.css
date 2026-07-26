@@ -1,0 +1,338 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#6C63FF,#4F8CFF);
+
+    color:white;
+
+}
+
+/* Navigation */
+
+.glass-nav{
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    border-bottom:1px solid rgba(255,255,255,.2);
+
+}
+
+/* Glass Card */
+
+.glass{
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:25px;
+
+    box-shadow:0 8px 32px rgba(0,0,0,.2);
+
+}
+
+/* Upload Area */
+
+.upload-box{
+
+    border:2px dashed rgba(255,255,255,.6);
+
+    border-radius:20px;
+
+    padding:50px;
+
+    text-align:center;
+
+    transition:.4s;
+
+}
+
+.upload-box:hover{
+
+    background:rgba(255,255,255,.1);
+
+    transform:translateY(-5px);
+
+}
+
+/* File Input */
+
+input[type=file]{
+
+    background:white;
+
+    border-radius:10px;
+
+}
+
+/* Select */
+
+.form-select{
+
+    border-radius:12px;
+
+}
+
+/* Buttons */
+
+.btn-custom{
+
+    background:white;
+
+    color:#4F46E5;
+
+    font-weight:bold;
+
+    border-radius:50px;
+
+    padding:14px;
+
+    transition:.4s;
+
+}
+
+.btn-custom:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+}
+
+/* Statistics */
+
+.stat-card{
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    transition:.4s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.stat-card h2{
+
+    font-size:38px;
+
+}
+
+/* AI Response */
+
+.response{
+
+    background:white;
+
+    color:#333;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    white-space:pre-wrap;
+
+    line-height:1.8;
+
+}
+
+/* Footer spacing */
+
+.mt-large{
+
+    margin-top:50px;
+
+}
+
+/* Loading */
+
+#loading{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.45);
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999;
+
+    color:white;
+
+    flex-direction:column;
+
+} 
+/* Upload icon animation */
+
+.upload-box i{
+
+    animation: float 2.5s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* Form Labels */
+
+.form-label{
+
+    color:white;
+}
+
+/* Heading */
+
+h1{
+
+    font-weight:700;
+
+}
+
+/* Paragraph */
+
+p{
+
+    color:rgba(255,255,255,.9);
+
+}
+
+/* Spinner */
+
+.spinner-border{
+
+    width:70px;
+
+    height:70px;
+
+}
+
+.response{
+
+    background:white;
+
+    color:#333;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+    max-height:600px;
+
+    overflow-y:auto;
+
+}
+
+.response::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.response::-webkit-scrollbar-thumb{
+
+    background:#6C63FF;
+
+    border-radius:10px;
+
+}
+
+/* Fade Animation */
+
+.glass{
+
+    animation:fadeIn .8s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Statistics Hover */
+
+.stat-card{
+
+    cursor:pointer;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-10px) scale(1.05);
+
+}
+
+/* Copy Button */
+
+.btn-light{
+
+    border-radius:30px;
+
+    font-weight:600;
+
+}
